@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Epicture.Views.ItemDetailPage"
+             Title="{Binding Item.Name}" BackgroundColor="LightSlateGray">
+    <StackLayout Spacing="20" Padding="15">
+        <ListView ItemsSource="{Binding Item.Pictures}" IsPullToRefreshEnabled="True" Refreshing="ListView_Refreshing"  ItemSelected="ListView_ItemSelected"
+            CachingStrategy="RecycleElement" RowHeight="60" HasUnevenRows="True">
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <ViewCell>
+                        <StackLayout Margin="8" BackgroundColor="Gray">
+                            <Image Source="{Binding Url}"/>
+                            <Label Text="test" TextColor="White"/>
+                        </StackLayout>
+                    </ViewCell>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+            <ListView.FooterTemplate>
+                <DataTemplate>
+                    <StackLayout Padding="20">
+                        <Label Text="{Binding Item.Description}"/>
+                        <Label Text="{Binding Item.View}"/>
+                    </StackLayout>
+                </DataTemplate>
+            </ListView.FooterTemplate>
+        </ListView>
+        <StackLayout Padding="0">
+            <StackLayout Orientation="Horizontal">
+                <Button x:Name="best" Text="Best" Clicked="Best_Clicked"/>
+                <Button x:Name="comment" Text="Comment" Clicked="Comment_Clicked"/>
+            </StackLayout>
+        </StackLayout>
+    </StackLayout>
+</ContentPage>

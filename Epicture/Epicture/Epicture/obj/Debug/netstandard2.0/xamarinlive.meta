@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XamlProjectMeta xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Files>
+    <XamlFileMeta>
+      <FilePath>C:\Users\ugosa\Projet\Epitech\Ancien Projet\DevApp\epicture_gitlab\Epicture\Epicture\Epicture\App.xaml</FilePath>
+      <Hash>C9-37-09-00-4A-9B-95-85-8A-85-80-2C-CE-71-99-06</Hash>
+      <Properties />
+    </XamlFileMeta>
+    <XamlFileMeta>
+      <FilePath>C:\Users\ugosa\Projet\Epitech\Ancien Projet\DevApp\epicture_gitlab\Epicture\Epicture\Epicture\Views\AccountPage.xaml</FilePath>
+      <Hash>C6-7C-BA-CF-2D-1E-26-93-9C-7F-AD-38-6D-F6-3E-5C</Hash>
+      <Properties>
+        <string>BackgroundColor</string>
+      </Properties>
+    </XamlFileMeta>
+    <XamlFileMeta>
+      <FilePath>C:\Users\ugosa\Projet\Epitech\Ancien Projet\DevApp\epicture_gitlab\Epicture\Epicture\Epicture\Views\ItemDetailPage.xaml</FilePath>
+      <Hash>69-80-14-9C-DE-32-64-9A-84-1A-5F-A2-3A-7C-BE-E9</Hash>
+      <Properties>
+        <string>Title</string>
+        <string>BackgroundColor</string>
+      </Properties>
+    </XamlFileMeta>
+    <XamlFileMeta>
+      <FilePath>C:\Users\ugosa\Projet\Epitech\Ancien Projet\DevApp\epicture_gitlab\Epicture\Epicture\Epicture\Views\LoginPage.xaml</FilePath>
+      <Hash>D3-22-4E-35-52-F7-25-6E-AD-82-28-B6-BC-52-2A-60</Hash>
+      <Properties>
+        <string>NavigationPage.HasNavigationBar</string>
+        <string>BackgroundImage</string>
+      </Properties>
+    </XamlFileMeta>
+    <XamlFileMeta>
+      <FilePath>C:\Users\ugosa\Projet\Epitech\Ancien Projet\DevApp\epicture_gitlab\Epicture\Epicture\Epicture\Views\MainPage\ItemsPage.xaml</FilePath>
+      <Hash>4B-3D-E4-10-3E-8A-FA-E7-F3-E3-99-31-6E-1D-F1-BC</Hash>
+      <Properties>
+        <string>Title</string>
+        <string>BarBackgroundColor</string>
+        <string>BackgroundColor</string>
+      </Properties>
+    </XamlFileMeta>
+    <XamlFileMeta>
+      <FilePath>C:\Users\ugosa\Projet\Epitech\Ancien Projet\DevApp\epicture_gitlab\Epicture\Epicture\Epicture\Views\NewPicPage.xaml</FilePath>
+      <Hash>89-6D-57-D0-FE-32-22-3B-45-28-ED-67-C7-6E-A0-20</Hash>
+      <Properties>
+        <string>Title</string>
+        <string>BackgroundColor</string>
+      </Properties>
+    </XamlFileMeta>
+    <XamlFileMeta>
+      <FilePath>C:\Users\ugosa\Projet\Epitech\Ancien Projet\DevApp\epicture_gitlab\Epicture\Epicture\Epicture\Views\Popup\PopupEntry.xaml</FilePath>
+      <Hash>58-C9-EF-09-65-6F-2F-12-E1-74-95-0C-10-DA-1B-6A</Hash>
+      <Properties />
+    </XamlFileMeta>
+    <XamlFileMeta>
+      <FilePath>C:\Users\ugosa\Projet\Epitech\Ancien Projet\DevApp\epicture_gitlab\Epicture\Epicture\Epicture\Views\SettingPage.xaml</FilePath>
+      <Hash>3C-C2-BF-25-C3-05-67-23-54-D6-57-9F-4B-E7-8B-22</Hash>
+      <Properties />
+    </XamlFileMeta>
+  </Files>
+</XamlProjectMeta>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XamlProjectMeta xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Files>
+    <XamlFileMeta>
+      <FilePath>C:\Users\ugosa\Projet\epicture_gitlab\Epicture\Epicture\Epicture\App.xaml</FilePath>
+      <Hash>C9-37-09-00-4A-9B-95-85-8A-85-80-2C-CE-71-99-06</Hash>
+      <Properties />
+    </XamlFileMeta>
+    <XamlFileMeta>
+      <FilePath>C:\Users\ugosa\Projet\epicture_gitlab\Epicture\Epicture\Epicture\Views\AboutPage.xaml</FilePath>
+      <Hash>86-E6-07-EB-81-3A-99-98-88-74-6B-8B-43-D9-7B-63</Hash>
+      <Properties>
+        <string>Title</string>
+      </Properties>
+    </XamlFileMeta>
+    <XamlFileMeta>
+      <FilePath>C:\Users\ugosa\Projet\epicture_gitlab\Epicture\Epicture\Epicture\Views\ItemDetailPage.xaml</FilePath>
+      <Hash>CF-97-7C-BA-02-51-A4-E7-0E-39-16-E2-E8-5B-A5-A2</Hash>
+      <Properties>
+        <string>Title</string>
+      </Properties>
+    </XamlFileMeta>
+    <XamlFileMeta>
+      <FilePath>C:\Users\ugosa\Projet\epicture_gitlab\Epicture\Epicture\Epicture\Views\ItemPage.xaml</FilePath>
+      <Hash>64-A0-8E-2F-F1-A1-5B-BC-4F-94-2C-DD-2E-3B-86-5D</Hash>
+      <Properties />
+    </XamlFileMeta>
+    <XamlFileMeta>
+      <FilePath>C:\Users\ugosa\Projet\epicture_gitlab\Epicture\Epicture\Epicture\Views\ItemPageMaster.xaml</FilePath>
+      <Hash>C5-E0-0B-09-E6-D1-55-43-E8-AE-5A-38-4A-E7-77-DB</Hash>
+      <Properties>
+        <string>Title</string>
+      </Properties>
+    </XamlFileMeta>
+    <XamlFileMeta>
+      <FilePath>C:\Users\ugosa\Projet\epicture_gitlab\Epicture\Epicture\Epicture\Views\ItemsPage.xaml</FilePath>
+      <Hash>1E-24-12-46-66-6C-44-7D-5B-81-DD-EC-2B-74-B8-49</Hash>
+      <Properties>
+        <string>Title</string>
+      </Properties>
+    </XamlFileMeta>
+    <XamlFileMeta>
+      <FilePath>C:\Users\ugosa\Projet\epicture_gitlab\Epicture\Epicture\Epicture\Views\MainPage.xaml</FilePath>
+      <Hash>47-1A-48-7C-80-CF-6B-EF-20-67-F1-49-06-62-5C-60</Hash>
+      <Properties />
+    </XamlFileMeta>
+    <XamlFileMeta>
+      <FilePath>C:\Users\ugosa\Projet\epicture_gitlab\Epicture\Epicture\Epicture\Views\MenuPage.xaml</FilePath>
+      <Hash>D0-82-39-F4-C7-69-64-B0-67-00-6B-43-E9-00-49-82</Hash>
+      <Properties>
+        <string>Title</string>
+      </Properties>
+    </XamlFileMeta>
+  </Files>
+</XamlProjectMeta>

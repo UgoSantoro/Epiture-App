@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<TabbedPage xmlns="http://xamarin.com/schemas/2014/forms"
+            xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+            xmlns:local="clr-namespace:Epicture.Converters"
+            x:Class="Epicture.Views.ItemsPage"
+            Title=""
+            x:Name="BrowseItemsPage" BarBackgroundColor="DodgerBlue" BackgroundColor="LightSlateGray">
+    <TabbedPage.Resources>
+        <ResourceDictionary>
+            <local:ImageUriConverter x:Key="ImageUriCnv"/>
+        </ResourceDictionary>
+    </TabbedPage.Resources>
+    <TabbedPage.ToolbarItems>
+        <ToolbarItem Icon="camera.png" Clicked="PostNewPic_Clicked"/>
+        <ToolbarItem Icon="user.png" Clicked="Goto_account"/>
+    </TabbedPage.ToolbarItems>
+    <ContentPage Title="Viral">
+        <ListView ItemsSource="{Binding New_Post}" IsPullToRefreshEnabled="True" Refreshing="New_ListView_Refreshing" ItemSelected="New_ListView_ItemSelected"
+            CachingStrategy="RecycleElement" RowHeight="60" HasUnevenRows="True">
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <ViewCell>
+                        <StackLayout BackgroundColor="White">
+                            <Label Text="{Binding Name}" TextColor="DodgerBlue"/>
+                            <Image Source="{Binding images, Converter={StaticResource ImageUriCnv}}"/>
+                        </StackLayout>
+                    </ViewCell>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+    </ContentPage>
+    <!--<ContentPage Title="Feed">
+        <ListView ItemsSource="{Binding Trending_Post}"  IsPullToRefreshEnabled="True" Refreshing="Trending_ListView_Refreshing" ItemSelected="Trending_ListView_ItemSelected"
+                CachingStrategy="RecycleElement"
+                RowHeight="60">
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <ViewCell>
+                        <StackLayout Margin="8" BackgroundColor="White">
+                            <Label Text="test"/>
+                            <Label Text="{Binding Name}"/>
+                            <Image Source="{Binding Url}"/>
+                            <StackLayout>
+
+                            </StackLayout>
+                        </StackLayout>
+                    </ViewCell>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+    </ContentPage>-->
+</TabbedPage>

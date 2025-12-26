@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:Epicture.Converters"
+             x:Class="Epicture.Views.AccountPage" BackgroundColor="LightSlateGray">
+    <!--<ContentPage.ToolbarItems>
+        <ToolbarItem Icon="settings.png" Clicked="ToolbarItem_Clicked"/>
+    </ContentPage.ToolbarItems>-->
+    <ContentPage.Resources>
+        <ResourceDictionary>
+            <local:UserImageUriConverter x:Key="ImageUriCnv"/>
+            <local:InverseBoolConverter x:Key="InverseBoolConverter"/>
+        </ResourceDictionary>
+    </ContentPage.Resources>
+    <ContentPage.Content>
+        <StackLayout>
+            <StackLayout IsVisible="{Binding IsConnected}" VerticalOptions="Fill" HorizontalOptions="Fill">
+                <StackLayout VerticalOptions="Start" HorizontalOptions="CenterAndExpand">
+                    <Label FontSize="Title" Text="{Binding User.url}" TextColor="White" HorizontalOptions="CenterAndExpand"/>
+                    <StackLayout Orientation="Horizontal">
+                        <Label FontSize="Subtitle" TextColor="White" Text="{Binding User.reputation_name}"/>
+                        <Label FontSize="Subtitle" TextColor="White" Text=" Points : "/>
+                        <Label FontSize="Subtitle" TextColor="White" Text="{Binding User.reputation}"/>
+                    </StackLayout>
+                    <Label Text="{Binding datecreated}"/>
+                </StackLayout>
+                    <ListView ItemsSource="{Binding Posted_Image}" IsPullToRefreshEnabled="True"
+                        CachingStrategy="RecycleElement" RowHeight="60" HasUnevenRows="True">
+                        <ListView.ItemTemplate>
+                            <DataTemplate>
+                                <ViewCell>
+                                    <StackLayout BackgroundColor="White">
+                                        <Label Text="{Binding title}" TextColor="DodgerBlue"/>
+                                        <Image Source="{Binding link}"/>
+                                    </StackLayout>
+                                </ViewCell>
+                            </DataTemplate>
+                        </ListView.ItemTemplate>
+                    </ListView>
+            </StackLayout>
+            <StackLayout IsVisible="{Binding IsConnected, Converter={StaticResource InverseBoolConverter}}">
+                <Label FontSize="Title" Text="You must be connected to see your account" HorizontalOptions="CenterAndExpand" VerticalOptions="CenterAndExpand"/>
+                <Button Text="Go to login" Clicked="Login_Clicked" HorizontalOptions="CenterAndExpand" VerticalOptions="CenterAndExpand"/>
+            </StackLayout>
+        </StackLayout>
+    </ContentPage.Content>
+</ContentPage>

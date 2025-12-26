@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Epicture.Views.LoginPage"
+             NavigationPage.HasNavigationBar="false"
+             BackgroundImage="Background.png">
+    <ContentPage.Content>
+        <StackLayout Padding="40" HorizontalOptions="FillAndExpand" VerticalOptions="CenterAndExpand">
+            <StackLayout HorizontalOptions="FillAndExpand" VerticalOptions="CenterAndExpand" Padding="0, 20, 0, 0" Spacing="15">
+                <Button Text="Connection" BackgroundColor="White" TextColor="Green" Opacity="20" BorderRadius="30" Clicked="Connection_Button_Clicked" HorizontalOptions="FillAndExpand"/>
+                <StackLayout x:Name="stackpin" IsVisible="False" Orientation="Horizontal">
+                    <Entry x:Name="entrypin" HorizontalOptions="FillAndExpand" TextColor="White"/>
+                    <Button Text="Setpin" Clicked="Button_Clicked" BackgroundColor="white" TextColor="Green"  Opacity="20" BorderRadius="30"/>
+                </StackLayout>
+                <Button Text="Continue as invited" BackgroundColor="White" TextColor="Green" Opacity="20" BorderRadius="30" Clicked="Invited_Button_Clicked"  HorizontalOptions="FillAndExpand"/>
+            </StackLayout>
+        </StackLayout>
+    </ContentPage.Content>
+</ContentPage>

@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "dgSpecHash": "cekdYJYJCCpInt8+aBjr3619hON3YlPj7rMml4GWxDO5zdJBU3So8wyFWZNJGglhocTLcx+zxXA1b+Y58kJ5UA==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ugosa\\Projet\\Epitech\\Ancien Projet\\DevApp\\epicture_gitlab\\Epicture\\Epicture\\Epicture\\Epicture.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ugosa\\.nuget\\packages\\livexaml\\2.1.73\\livexaml.2.1.73.nupkg.sha512",
+    "C:\\Users\\ugosa\\.nuget\\packages\\microsoft.appcenter\\2.1.1\\microsoft.appcenter.2.1.1.nupkg.sha512",
+    "C:\\Users\\ugosa\\.nuget\\packages\\microsoft.appcenter.analytics\\2.1.1\\microsoft.appcenter.analytics.2.1.1.nupkg.sha512",
+    "C:\\Users\\ugosa\\.nuget\\packages\\microsoft.appcenter.crashes\\2.1.1\\microsoft.appcenter.crashes.2.1.1.nupkg.sha512",
+    "C:\\Users\\ugosa\\.nuget\\packages\\microsoft.netcore.platforms\\1.1.0\\microsoft.netcore.platforms.1.1.0.nupkg.sha512",
+    "C:\\Users\\ugosa\\.nuget\\packages\\netstandard.library\\2.0.3\\netstandard.library.2.0.3.nupkg.sha512",
+    "C:\\Users\\ugosa\\.nuget\\packages\\newtonsoft.json\\12.0.2\\newtonsoft.json.12.0.2.nupkg.sha512",
+    "C:\\Users\\ugosa\\.nuget\\packages\\rg.plugins.popup\\1.2.0.223\\rg.plugins.popup.1.2.0.223.nupkg.sha512",
+    "C:\\Users\\ugosa\\.nuget\\packages\\xamarin.forms\\4.2.0.848062\\xamarin.forms.4.2.0.848062.nupkg.sha512"
+  ],
+  "logs": []
+}
